@@ -1,10 +1,6 @@
-FROM ghcr.io/engineer-man/piston
+FROM ghcr.io/engineer-man/piston:latest
 
-# Expose port
+# Don't override CMD - use image ka original CMD
 EXPOSE 2000
 
-# Set environment variable
 ENV PISTON_PORT=2000
-
-# Start command (image ka CMD use hoga)
-CMD ["node", "src/server.js"]
