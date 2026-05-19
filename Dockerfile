@@ -7,4 +7,4 @@ EXPOSE 2000
 ENV PISTON_PORT=2000
 
 # Start command (image ka CMD use hoga)
-CMD ["npm", "start"]
+CMD ["node", "src/server.js"]
